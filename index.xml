@@ -21,4 +21,10 @@
 &lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id="rezultatas"&gt;Rezultatas&lt;/h2&gt;
 &lt;p&gt;Atidaręs HTTP 80 prievadą ir naršyklėje įvedęs&lt;/p&gt;
 &lt;p&gt;serverio IP adresą, pamačiau standartinį nginx puslapį.&lt;/p&gt;
-&lt;p&gt;&lt;img alt="Veikiantis nginx serveris" decoding="async" loading="lazy" src="https://r0kxas.github.io/images/nginx.png"&gt;&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;&lt;img alt="Veikiantis nginx serveris" decoding="async" loading="lazy" src="https://r0kxas.github.io/images/nginx.png"&gt;&lt;/p&gt;</description></item><item><title>Apie mane</title><link>https://r0kxas.github.io/apie-mane/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://r0kxas.github.io/apie-mane/</guid><description>&lt;p&gt;Esu Rokas Urbanovičius, Vilniaus Gedimino technikos&lt;/p&gt;
+&lt;p&gt;universiteto programų sistemų studentas.&lt;/p&gt;
+&lt;p&gt;Mano akademinė grupė – PRIF 23/4.&lt;/p&gt;
+&lt;p&gt;Domiuosi programavimu, interneto svetainių kūrimu&lt;/p&gt;
+&lt;p&gt;ir debesų kompiuterijos technologijomis.&lt;/p&gt;
+&lt;p&gt;Šį tinklaraštį sukūriau naudodamas Hugo, PaperMod&lt;/p&gt;
+&lt;p&gt;temą ir GitHub Pages paslaugą.&lt;/p&gt;</description></item></channel></rss>
