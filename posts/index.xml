@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+  <channel>
+    <title>Posts on Roko tinklaraštis</title>
+    <link>https://r0kxas.github.io/posts/</link>
+    <description>Recent content in Posts on Roko tinklaraštis</description>
+    <generator>Hugo</generator>
+    <language>lt-LT</language>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://r0kxas.github.io/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mano pirmasis tinklaraščio įrašas</title>
+      <link>https://r0kxas.github.io/posts/pirmas-irasas/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://r0kxas.github.io/posts/pirmas-irasas/</guid>
+      <description>&lt;p&gt;Studijuoju programų sistemas VILNIUS TECH universitete.&lt;/p&gt;
+&lt;p&gt;Šį tinklaraštį sukūriau atlikdamas debesų kompiuterijos&lt;/p&gt;
+&lt;p&gt;laboratorinį darbą.&lt;/p&gt;
+&lt;p&gt;Pirmoje laboratorinio darbo dalyje sukūriau virtualų&lt;/p&gt;
+&lt;p&gt;Ubuntu serverį Microsoft Azure aplinkoje, prisijungiau&lt;/p&gt;
+&lt;p&gt;prie jo naudodamas SSH ir paleidau savo interneto puslapį&lt;/p&gt;
+&lt;p&gt;su nginx serveriu.&lt;/p&gt;
+&lt;p&gt;Šioje darbo dalyje mokausi naudotis Hugo ir Git&lt;/p&gt;
+&lt;p&gt;versijų kontrolės sistema.&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
