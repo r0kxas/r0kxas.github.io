@@ -23,5 +23,27 @@
 &lt;p&gt;Šioje darbo dalyje mokausi naudotis Hugo ir Git&lt;/p&gt;
 &lt;p&gt;versijų kontrolės sistema.&lt;/p&gt;</description>
     </item>
+    <item>
+      <title>Nginx serverio diegimas</title>
+      <link>https://r0kxas.github.io/posts/nginx-serveris/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://r0kxas.github.io/posts/nginx-serveris/</guid>
+      <description>&lt;p&gt;Atlikdamas laboratorinį darbą sukūriau virtualų Ubuntu&lt;/p&gt;
+&lt;p&gt;serverį Microsoft Azure aplinkoje ir įdiegiau nginx.&lt;/p&gt;
+&lt;h2 id=&#34;nginx-serverio-diegimas&#34;&gt;Nginx serverio diegimas&lt;/h2&gt;
+&lt;p&gt;Serveriui įdiegti ir paleisti naudojau šias komandas:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo apt update
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo apt install nginx
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo systemctl start nginx
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo systemctl status nginx
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;h2 id=&#34;rezultatas&#34;&gt;Rezultatas&lt;/h2&gt;
+&lt;p&gt;Atidaręs HTTP 80 prievadą ir naršyklėje įvedęs&lt;/p&gt;
+&lt;p&gt;serverio IP adresą, pamačiau standartinį nginx puslapį.&lt;/p&gt;
+&lt;p&gt;&lt;img alt=&#34;Veikiantis nginx serveris&#34; decoding=&#34;async&#34; loading=&#34;lazy&#34; src=&#34;https://r0kxas.github.io/images/nginx.png&#34;&gt;&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>
